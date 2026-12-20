@@ -1,6 +1,6 @@
 # Aurora Tracker
 
-![Aurora Tracker main window](docs/images/main-window.png)
+![Aurora Tracker](docs/images/keyart.jpg)
 
 **Aurora Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, MIDI and a song generator. Your old **MOD, XM, IT and S3M** files open straight away.
 
@@ -82,6 +82,9 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 - **Autosave:** your song is saved every 30 seconds. After a crash, Aurora offers to restore it.
 
 ## Screenshots
+
+![Main window](docs/images/main-window.png)
+*The main window: channels with live scopes, the pattern editor, the mixer and the instruments.*
 
 ![Per-channel effects](docs/images/channel-fx.png)
 *Per-channel filter, drive, bitcrusher and ping-pong delay.*
