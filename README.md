@@ -41,6 +41,23 @@ The channel effects panel has tabs for **Tone**, **Voice**, **Dynamics**, **Spac
 
 ![3D positioning](docs/images/space-fx.png)
 
+### Your own effects: Audio Units and scripts
+![Plug-ins on a channel](docs/images/plugins.png)
+
+The **Plug-ins** tab in each channel's effects holds up to four effects of your own, and the **FX** button next to MB holds up to eight on the whole mix. They run after the built-in effects and are saved in the song.
+- **Audio Units:** **Add Plug-in ▸ Audio Unit** lists the effects installed on your Mac, by maker. Open the plug-in's own window to tweak it; its settings are saved with the song. Plug-ins get the song's tempo and position, so tempo-synced delays and the like follow along. If a plug-in is missing on another Mac, the sound passes through unchanged and the panel says what's missing.
+- **Scripts:** write an effect in a few lines of a small, built-in language (`.adsp` files). `slider` lines become knobs in the panel, the editor compiles as you type and shows errors by line, and six examples come with it: Warm Drive, Tempo Tremolo, Ring Modulator, Tape Echo, Lo-Fi Sampler and Auto Pan.
+
+```
+desc: Warm Drive
+slider drive = 4 [1, 20] Drive
+@sample
+  l = tanh(l * drive)
+  r = tanh(r * drive)
+```
+
+![Script editor](docs/images/script-editor.png)
+
 ### Melody Assistant
 ![Melody Assistant](docs/images/melody-assistant.png)
 
@@ -167,6 +184,7 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 - **MOD export** is for Amiga and ProTracker compatibility, so envelopes, auto-vibrato and channel effects can't be stored there. XM can't hold channel effects either. Use .atrk to keep everything.
 - **Autotune** follows one note at a time, which suits vocals, leads and bass. Since every tracker channel plays one note at a time, that covers most uses.
 - **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
+- **Audio Units:** effects only, not instruments. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
 - **Command line:** the app can render a song without its window: `"Aurora Tracker.app/Contents/MacOS/AuroraTracker" --render song.xm out.wav`.
 
 ## Feedback
