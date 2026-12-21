@@ -56,7 +56,11 @@ slider drive = 4 [1, 20] Drive
   r = tanh(r * drive)
 ```
 
+![An Audio Unit EQ and delay on a channel, with the EQ's own window open](docs/images/audio-unit.png)
+*External Audio Units on channel 2: Apple's N-Band EQ, with its own window, and a delay mixed in at 35 %.*
+
 ![Script editor](docs/images/script-editor.png)
+*The script editor: the code on the left, its sliders on the right, and a status line that shows errors by line.*
 
 ### Melody Assistant
 ![Melody Assistant](docs/images/melody-assistant.png)
