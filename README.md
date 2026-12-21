@@ -78,6 +78,20 @@ A panel under the pattern (⌥⌘1–4) adds things a tracker usually doesn't ha
 
 Your own keyboard layout with the note keys, shortcuts and key-off keys marked. Keys light up as you press them. Below it, an eight-octave piano lights up with the song's notes in each channel's colour; click it to play or to write notes in edit mode.
 
+### Mic Tools: hum, beatbox and chop
+![Hum a melody](docs/images/mic-hum.png)
+
+**Pattern ▸ Mic Tools…** (⌥⌘M) turns your voice and your loops into patterns. Press **Record One Pass**: the pattern plays a bar of count-in with a click, and you record one pass in time. Or open an audio file you already have.
+- **Hum:** hum or sing a melody, and it is written as notes in time, with the instrument you choose. Notes can snap to the song's key, to a pentatonic scale or to any note, and the key is found from your melody if it doesn't fit the song. You can also move the octave, set the timing and add key-offs and dynamics. The notes are shown in a piano roll before you write them.
+- **Beatbox:** say "boots", "k" and "ts", and you get kick, snare and hi-hat on their own channels with the drums you choose. Click a hit to change its drum, and set how sensitive it listens.
+- **Chop:** open a drum loop or any audio. It is cut at every hit into one instrument with a slice per key from C-4, its tempo is found, and the beat is written back into the pattern, so it plays as before and you can rearrange the slices. Click a slice to hear it.
+
+Everything lands as ordinary notes, and ⌘Z undoes it.
+
+![Beatbox to drums](docs/images/mic-beatbox.png)
+
+![Chop a loop](docs/images/mic-chop.png)
+
 ### Melody Assistant
 ![Melody Assistant](docs/images/melody-assistant.png)
 
@@ -206,6 +220,7 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 - **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
 - **Audio Units:** effects only, not instruments. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
 - **Audio tracks and automation** are saved in .atrk only. Stem export writes one extra WAV per audio track.
+- **Updates:** once a day at launch, the app looks at this page for a newer version and offers to download it. Turn it off, or check by hand, in **Settings ▸ Updates** or with **Aurora Tracker ▸ Check for Updates…**. Nothing about you or your Mac is sent.
 - **Command line:** the app can render a song without its window: `"Aurora Tracker.app/Contents/MacOS/AuroraTracker" --render song.xm out.wav`.
 
 ## Feedback
