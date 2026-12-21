@@ -1,8 +1,8 @@
-# Aurora Tracker
+# Northglow Tracker
 
-![Aurora Tracker](docs/images/keyart.jpg)
+![Northglow Tracker](docs/images/keyart.jpg)
 
-**Aurora Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, vocal effects, a melody assistant, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
+**Northglow Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, vocal effects, a melody assistant, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
 
 It is a native Mac app written in Swift, and not a port or an emulator.
 
@@ -10,7 +10,9 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 
 **Free to try:** everything works for **60 minutes** of use. **[Buy a license key](https://buy.polar.sh/polar_cl_jmw52PnZwQ05vyy59dhzl0Mb4k57hJYZ3suST0tkgCK)** to keep saving and exporting. It costs **$9.99** (€9.99 · 99 kr), one-time, and works on up to 3 Macs.
 
-🎧 **Hear it:** [Aurora Borealis](docs/aurora-borealis-demo.mp3), the demo song that ships with the app, rendered by Aurora's own engine.
+🎧 **Hear it:** [Aurora Borealis](docs/aurora-borealis-demo.mp3), the demo song that ships with the app, rendered by Northglow's own engine.
+
+> **New name:** Northglow Tracker was called *Aurora Tracker* until version 1.4. It was renamed in 1.4.1 because another music tracker already used that name. License keys, songs and settings carry over.
 
 > This repository hosts the app downloads, screenshots and documentation. The source code is private.
 
@@ -124,7 +126,7 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
   - 10 presets, from Supersaw and Acid Drive to FM Bell and Chip Tri.
   - Loops are seamless, so the sounds work as tracker instruments.
 - **Sampler:**
-  - Record from a microphone, an audio interface or **Aurora's own output** (resampling).
+  - Record from a microphone, an audio interface or **Northglow's own output** (resampling).
   - "Wait for sound" starts the recording when the level rises.
   - Silence is trimmed and the level normalized automatically.
 - **Instrument editor:**
@@ -139,26 +141,26 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
 - **Keyboard input:**
   - Your keyboard connects automatically, also when you plug it in while the app is running.
   - Record step by step or live while the song plays. Chords spread across channels, and velocity becomes note volume.
-- **MIDI out:** Aurora appears as a MIDI source in other apps. You can also send to a hardware port. Choose per channel which MIDI channel its notes go to.
-- **MIDI clock:** send it (24 ppqn plus Start/Stop), or sync Aurora's tempo to an incoming clock.
+- **MIDI out:** Northglow appears as a MIDI source in other apps. You can also send to a hardware port. Choose per channel which MIDI channel its notes go to.
+- **MIDI clock:** send it (24 ppqn plus Start/Stop), or sync Northglow's tempo to an incoming clock.
 
 ### Files in, music out
 | Opens | Saves and exports |
 |---|---|
-| **MOD** (ProTracker and multi-channel variants, Amiga `mod.*` names) | Aurora's own format (.atrk), which keeps everything |
+| **MOD** (ProTracker and multi-channel variants, Amiga `mod.*` names) | Northglow's own format (.atrk), which keeps everything |
 | **XM** (envelopes, multi-sample instruments, 16-bit) | **XM** |
 | **IT** (Impulse Tracker, including compressed samples) | **MOD**: samples are resampled and notes folded into the Amiga's range |
 | **S3M** (Scream Tracker 3) | **WAV**, **M4A** and **MP3** |
 | | **Stems**: one WAV per channel, equal length, ready for your DAW |
 
-When a format can't hold everything, Aurora tells you what changed. That happens when an IT file uses features the engine doesn't have, or when you save to MOD.
+When a format can't hold everything, Northglow tells you what changed. That happens when an IT file uses features the engine doesn't have, or when you save to MOD.
 
 ### Looks and feel
 - **Visualizer** (⇧⌘F): a demoscene-style full-screen show in five modes, from copper bars and a sine scroller to a neon tunnel and a kaleidoscope.
 - **Themes:** **Aurora**, **Workbench** and **Retro DOS**.
 - **Remappable keys:** every key for transport, editing, octave and instrument can be changed in Settings.
 - **Audio settings:** choose the output device and buffer size, with the latency shown.
-- **Autosave:** your song is saved every 30 seconds. After a crash, Aurora offers to restore it.
+- **Autosave:** your song is saved every 30 seconds. After a crash, Northglow offers to restore it.
 
 ## Screenshots
 
@@ -189,8 +191,8 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 
 ## Install
 
-1. Download `Aurora-Tracker-<version>-macOS.zip` from [Releases](../../releases/latest) and unzip it.
-2. Move **Aurora Tracker.app** to your Applications folder.
+1. Download `Northglow-Tracker-<version>-macOS.zip` from [Releases](../../releases/latest) and unzip it.
+2. Move **Northglow Tracker.app** to your Applications folder.
 3. The app is not notarized by Apple yet, so the first time:
    - Right-click (or Control-click) the app, choose **Open**, then **Open** again.
    - On recent macOS versions, you may instead have to go to **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**.
@@ -199,7 +201,7 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 ## Free trial and license key
 
 - **Trial:**
-  - Every feature works for **60 minutes** of use. Time only counts while Aurora is the active app or is playing music.
+  - Every feature works for **60 minutes** of use. Time only counts while Northglow is the active app or is playing music.
   - The **TRIAL** badge in the top bar shows how much time is left.
 - **After the trial:** playing, editing, sampling and the synth keep working. **Saving and exporting** need a license key.
 - **License key:**
@@ -208,7 +210,7 @@ When a format can't hold everything, Aurora tells you what changed. That happens
   - [Buy it here](https://buy.polar.sh/polar_cl_jmw52PnZwQ05vyy59dhzl0Mb4k57hJYZ3suST0tkgCK).
 - **Activate:**
   - Get your key (`AURORA-…`) from the order confirmation email, or sign in to the [Polar customer portal](https://polar.sh/moran-software/portal) with your email.
-  - In the app, choose **Aurora Tracker ▸ Enter License Key…** (or click the TRIAL badge), paste the key and click **Activate**.
+  - In the app, choose **Northglow Tracker ▸ Enter License Key…** (or click the TRIAL badge), paste the key and click **Activate**.
   - This needs an internet connection once. After that the app also works offline.
 - **Move to another Mac:** go to **Settings ▸ License ▸ Deactivate This Mac**, or free a Mac in the [Polar customer portal](https://polar.sh/moran-software/portal).
 
@@ -220,8 +222,8 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 - **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
 - **Audio Units:** effects only, not instruments. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
 - **Audio tracks and automation** are saved in .atrk only. Stem export writes one extra WAV per audio track.
-- **Updates:** once a day at launch, the app looks at this page for a newer version and offers to download it. Turn it off, or check by hand, in **Settings ▸ Updates** or with **Aurora Tracker ▸ Check for Updates…**. Nothing about you or your Mac is sent.
-- **Command line:** the app can render a song without its window: `"Aurora Tracker.app/Contents/MacOS/AuroraTracker" --render song.xm out.wav`.
+- **Updates:** once a day at launch, the app looks at this page for a newer version and offers to download it. Turn it off, or check by hand, in **Settings ▸ Updates** or with **Northglow Tracker ▸ Check for Updates…**. Nothing about you or your Mac is sent.
+- **Command line:** the app can render a song without its window: `"Northglow Tracker.app/Contents/MacOS/NorthglowTracker" --render song.xm out.wav`.
 
 ## Feedback
 
