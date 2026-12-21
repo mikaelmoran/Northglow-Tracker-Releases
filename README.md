@@ -62,6 +62,22 @@ slider drive = 4 [1, 20] Drive
 ![Script editor](docs/images/script-editor.png)
 *The script editor: the code on the left, its sliders on the right, and a status line that shows errors by line.*
 
+### Audio tracks, takes and automation
+![Audio tracks under the pattern](docs/images/audio-tracks.png)
+
+A panel under the pattern (⌥⌘1–4) adds things a tracker usually doesn't have:
+- **Audio tracks:** up to 16 tracks of recorded or imported audio (vocals, guitar, loops) under your patterns. Clips sit on song rows and play in time, also when you start mid-song, jump or loop a pattern. Each track has mute, solo, record arm, input choice and volume.
+- **Recording:** arm a track and press **Record** (⇧⌘R). What you play lands where you heard it. **Loop Rec** loops the pattern and keeps every pass as a take.
+- **Takes:** pick the take that plays, audition it in the song, keep the best, and set the clip's gain and fades.
+- **Automation:** draw curves for channel volume, pan, filter, drive, vowel and 3D direction, the master's volume, reverb and width, and audio track volume and pan.
+
+![Automation lanes](docs/images/automation.png)
+
+### On-screen keyboard
+![Keyboard and piano](docs/images/keyboard.png)
+
+Your own keyboard layout with the note keys, shortcuts and key-off keys marked. Keys light up as you press them. Below it, an eight-octave piano lights up with the song's notes in each channel's colour; click it to play or to write notes in edit mode.
+
 ### Melody Assistant
 ![Melody Assistant](docs/images/melody-assistant.png)
 
@@ -189,6 +205,7 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 - **Autotune** follows one note at a time, which suits vocals, leads and bass. Since every tracker channel plays one note at a time, that covers most uses.
 - **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
 - **Audio Units:** effects only, not instruments. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
+- **Audio tracks and automation** are saved in .atrk only. Stem export writes one extra WAV per audio track.
 - **Command line:** the app can render a song without its window: `"Aurora Tracker.app/Contents/MacOS/AuroraTracker" --render song.xm out.wav`.
 
 ## Feedback
