@@ -2,7 +2,7 @@
 
 ![Aurora Tracker](docs/images/keyart.jpg)
 
-**Aurora Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, MIDI and a song generator. Your old **MOD, XM, IT and S3M** files open straight away.
+**Aurora Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, vocal effects, a melody assistant, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
 
 It is a native Mac app written in Swift, and not a port or an emulator.
 
@@ -27,6 +27,34 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 - **Per-channel effects:** low-pass or high-pass filter with resonance, drive, bitcrusher and a tempo-synced ping-pong delay.
 - **Mixer:** master volume, reverb, stereo width and **swing** (straight to triplet shuffle). Interpolation can be Amiga, Linear or Cubic.
 - **Paula A500 mode:** emulates the Amiga's 8-bit output, its RC and "LED" filters (E00/E01) and hard left/right panning. MOD files open in this mode automatically.
+
+### Voice and space, on every channel
+![Voice effects](docs/images/voice-fx.png)
+
+The channel effects panel has tabs for **Tone**, **Voice**, **Dynamics**, **Space** and **MIDI**. Everything runs in real time and is saved with the song.
+- **Autotune:** pulls the pitch to the nearest note of a key and scale (chromatic, major, minor, pentatonic or blues). *From song* finds the key for you. The retune speed goes from hard robot to natural, and a tuner shows the note it hears.
+- **Formant filter:** shapes any sound into the vowels A, E, I, O and U, with a throat control that moves the formants up or down.
+- **Vocoder:** 16 bands. The channel is the carrier (a synth or pad works best), and another channel is the voice that shapes it. The voice channel can be hidden from the mix.
+- **Voice carver:** dips a channel's vocal range only while a chosen voice channel is singing, so the vocal cuts through.
+- **Multiband compressor:** three bands with their own gain and gain-reduction meters. The **MB** button puts one on the whole mix too.
+- **3D positioning:** drag the sound around the listener's head to set its direction and distance, raise or lower it, or let it orbit in time with the song. Built for headphones, with time and level differences between the ears, head shadow and air absorption.
+
+![3D positioning](docs/images/space-fx.png)
+
+### Melody Assistant
+![Melody Assistant](docs/images/melody-assistant.png)
+
+**Pattern ▸ Melody Assistant…** (⇧⌘A) listens to the key and chords in a pattern and writes notes for you: a **melody**, a **bassline**, an **arpeggio**, a **harmony** a third, fourth, fifth or octave above another channel, or **Fix to key**, which moves stray notes into the key. It respects your selection, *Try Another* gives a new idea, and ⌘Z undoes it.
+
+### Visual Lab
+![Visual Lab analyzer](docs/images/visual-lab-analyzer.png)
+
+**View ▸ Visual Lab** (⇧⌘K) opens its own window.
+- **Analyzer:** a scrolling spectrogram (the master or any channel), a spectrum with peak hold, a goniometer with a correlation meter, **EBU R128 loudness** (momentary, short-term and integrated LUFS, plus peak) and per-channel meters that show which effects are on.
+- **Visualizer:** five modes with live previews: *Classic* copper bars and sine scroller, a neon *Tunnel*, *Particles* fired by each channel, a 3D spectrum *Ridgeline* and a *Kaleidoscope*. Keys 1 to 5 switch modes in full screen.
+- **Export Video…:** renders the song as a music video (H.264 and AAC; 720p, 1080p or square 1080; 30 or 60 fps). It renders offline, so picture and sound stay in sync, and faster than real time.
+
+![Visual Lab visualizer](docs/images/visual-lab-visualizer.png)
 
 ### Song generator
 ![Song generator](docs/images/song-generator.png)
@@ -75,7 +103,7 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 When a format can't hold everything, Aurora tells you what changed. That happens when an IT file uses features the engine doesn't have, or when you save to MOD.
 
 ### Looks and feel
-- **Visualizer** (⇧⌘F): a demoscene-style full-screen show with copper bars, a starfield, a sine scroller, a spectrum and per-channel VU meters.
+- **Visualizer** (⇧⌘F): a demoscene-style full-screen show in five modes, from copper bars and a sine scroller to a neon tunnel and a kaleidoscope.
 - **Themes:** **Aurora**, **Workbench** and **Retro DOS**.
 - **Remappable keys:** every key for transport, editing, octave and instrument can be changed in Settings.
 - **Audio settings:** choose the output device and buffer size, with the latency shown.
@@ -136,7 +164,9 @@ When a format can't hold everything, Aurora tells you what changed. That happens
 ## Good to know
 
 - **MP3 export** uses the free LAME encoder (or ffmpeg) if it is installed, for example with `brew install lame`. WAV, M4A and stems need nothing extra.
-- **MOD export** is for Amiga and ProTracker compatibility, so envelopes, auto-vibrato and channel effects can't be stored there. Use .atrk (or XM) to keep everything.
+- **MOD export** is for Amiga and ProTracker compatibility, so envelopes, auto-vibrato and channel effects can't be stored there. XM can't hold channel effects either. Use .atrk to keep everything.
+- **Autotune** follows one note at a time, which suits vocals, leads and bass. Since every tracker channel plays one note at a time, that covers most uses.
+- **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
 - **Command line:** the app can render a song without its window: `"Aurora Tracker.app/Contents/MacOS/AuroraTracker" --render song.xm out.wav`.
 
 ## Feedback
