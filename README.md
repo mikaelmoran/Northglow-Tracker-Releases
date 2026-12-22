@@ -2,7 +2,7 @@
 
 ![Northglow Tracker](docs/images/keyart.jpg)
 
-**Northglow Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a modular synth, a sampler, vocal effects, a melody assistant, an arrangement view, a live mode, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
+**Northglow Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a modular synth, a sampler, vocal effects, a melody assistant, a mixer, a piano roll, a chord track, mastering, an arrangement view, a live mode, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
 
 It is a native Mac app written in Swift, and not a port or an emulator.
 
@@ -10,7 +10,7 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 
 **Free to try:** everything works for **60 minutes** of use. **[Buy a license key](https://buy.polar.sh/polar_cl_jmw52PnZwQ05vyy59dhzl0Mb4k57hJYZ3suST0tkgCK)** to keep saving and exporting. It costs **$9.99** (€9.99 · 99 kr), one-time, and works on up to 3 Macs.
 
-🎧 **Hear it:** [Aurora Borealis](docs/aurora-borealis-demo.mp3), the demo song that ships with the app, rendered by Northglow's own engine.
+🎧 **Hear it:** [Aurora Borealis](docs/aurora-borealis-demo.mp3) and [Glass Horizon](docs/glass-horizon-demo.mp3), the two demo songs that ship with the app, rendered and mastered by Northglow's own engine.
 
 > **New name:** Northglow Tracker was called *Aurora Tracker* until version 1.4. It was renamed in 1.4.1 because another music tracker already used that name. License keys, songs and settings carry over.
 
@@ -27,7 +27,7 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 - **The classic effect set:** arpeggio, portamento, vibrato, tremolo, retrigger, note delay, pattern loops and the rest. Every XM volume-column command works too, so songs written in the old tools play back correctly.
 - **Channels:** up to 32. Each channel card has a live oscilloscope, mute and solo.
 - **Per-channel effects:** low-pass or high-pass filter with resonance, drive, bitcrusher and a tempo-synced ping-pong delay.
-- **Mixer:** master volume, reverb and stereo width. Interpolation can be Amiga, Linear or Cubic.
+- **Master section:** master volume, reverb and stereo width. Interpolation can be Amiga, Linear or Cubic.
 - **Sidechain ducking:** let pads and bass dip on every kick and swell back, the classic pump. Choose the channel to duck under, the depth and the release, and watch the dip live.
 - **Key and scale:** set the song's key (major, minor, the modes, pentatonics or blues). Notes outside it show in amber, the piano dims them, and a lock keeps new notes in key. **Detect** finds the key of a song and **Fit Notes** moves stray notes into it.
 - **Groove:** swing on 16ths or 8ths, humanized timing and velocity, and groove presets from Light swing to Hard swing. Keep single channels straight, so the bass stays on the grid while the hats swing.
@@ -74,7 +74,8 @@ A panel under the pattern (⌥⌘1–4) adds things a tracker usually doesn't ha
 - **Audio tracks:** up to 16 tracks of recorded or imported audio (vocals, guitar, loops) under your patterns. Clips sit on song rows and play in time, also when you start mid-song, jump or loop a pattern. Each track has mute, solo, record arm, input choice and volume.
 - **Recording:** arm a track and press **Record** (⇧⌘R). What you play lands where you heard it. **Loop Rec** loops the pattern and keeps every pass as a take.
 - **Takes:** pick the take that plays, audition it in the song, keep the best, and set the clip's gain and fades.
-- **Automation:** draw curves for channel volume, pan, filter, drive, vowel and 3D direction, the master's volume, reverb and width, and audio track volume and pan.
+- **Automation:** draw curves for channel volume, pan, filter, drive, vowel, echo and 3D direction, the master's volume, reverb and width, audio track volume and pan, and the knobs of your modular synths.
+- **Record knob moves:** turn on **Rec Knobs** (⌥⌘R) and move a channel's filter, drive, echo, vowel or 3D knobs, or a modular synth's knobs, while the song plays. Your moves become automation, and a new pass replaces the old one where you played over it.
 
 ![Automation lanes](docs/images/automation.png)
 
@@ -116,6 +117,48 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
 ![Arrangement view](docs/images/arrangement.png)
 
 The **Arrange** tab (⌥⌘0) shows the whole song as blocks, each with a picture of its notes. Drag blocks to reorder them, repeat a part, make a copy unique, or add a new pattern after one. A playhead follows the song.
+
+### Mixer
+![Mixer](docs/images/mixer.png)
+
+The **Mixer** tab (⌥⌘6) gives every channel a strip:
+- **Strips:** a fader with a level meter, pan, mute and solo. Double-click a fader for 0 dB.
+- **Sends:** each channel sends to a shared reverb and a tempo-synced echo, with the echo's time, feedback and tone set once for the song.
+- **Groups:** put channels in groups such as *Drums* or *Synths*, each with its own fader and mute.
+- **Master:** the master volume and the mastering button sit at the end.
+
+### Piano roll
+![Piano roll and chord track](docs/images/piano-roll.png)
+
+Switch the pattern between **Grid** and **Piano Roll** (⌥⌘P). The piano roll shows every channel's notes as bars, and the selected channel's notes are the ones you edit:
+- Click to draw a note, drag it to move it, and drag its end to change its length.
+- Double-click or ⌥-click to delete a note. Click another channel's note to edit that channel.
+- The chords from the chord track run along the top, and the notes play as you place them.
+
+Everything is written back as ordinary tracker notes and key-offs, and ⌘Z undoes it.
+
+### Chord track
+The **Chords** tab (⌥⌘7) puts a chord on each bar:
+- **Choosing chords:** click a bar to pick a chord. The chords in the song's key come first. **Detect** reads the chords from the notes you already have.
+- **Following the chords:** choose what each channel does when a chord changes: *Bass*, *Chords* or *Melody*. Change a chord, and those channels' notes move to the new chord. ⌘Z brings the old one back.
+- **Writing parts:** **Write** adds a bass, pad chords, stabs or an arpeggio that follows the chords, on the channel and with the instrument you choose.
+- **Melody Assistant:** it follows the chord track too.
+
+### Mastering
+![Mastering](docs/images/mastering.png)
+
+**File ▸ Mastering…** makes your export as loud as streaming services expect:
+- **Style:** *Warm*, *Clear* or *Punchy* tone, then a compressor and a look-ahead limiter.
+- **Loudness:** −14 LUFS for Spotify, YouTube and Tidal, −16 LUFS for Apple Music, or louder for clubs.
+- **Peak limit:** keeps the peaks under −1 dB.
+
+Measure the song to hear the mastered sound while you play. WAV, M4A and MP3 exports are mastered; stems are not.
+
+### Instrument plug-ins
+The piano button above the instrument list loads an **Audio Unit instrument** (a synth or sampler installed on your Mac) into an instrument slot. The tracker's notes, volumes and pitch slides play it, **Plug-in** opens its own window, and its sound is saved with the song. A recording of it is kept as the instrument's sample, so the waveform shows and XM and MOD exports still have the sound.
+
+### Welcome tour
+New users get a five-step tour of notes, playing, the piano roll, the mixer and exporting. **Help ▸ Welcome Tour** shows it again.
 
 ### Key and sidechain
 ![Song key](docs/images/song-key.png)
@@ -270,7 +313,7 @@ When a format can't hold everything, Northglow tells you what changed. That happ
 - **MOD export** is for Amiga and ProTracker compatibility, so envelopes, auto-vibrato and channel effects can't be stored there. XM can't hold channel effects either. Use .atrk to keep everything.
 - **Autotune** follows one note at a time, which suits vocals, leads and bass. Since every tracker channel plays one note at a time, that covers most uses.
 - **3D positioning** is made for headphones. On speakers you mostly hear panning and distance.
-- **Audio Units:** effects only, not instruments. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
+- **Audio Units:** effects on channels and the mix, and instruments in instrument slots. On Apple Silicon a plug-in needs a native (or universal) version. A plug-in that only runs in its own process works while you play but is skipped when exporting.
 - **Audio tracks and automation** are saved in .atrk only. Stem export writes one extra WAV per audio track.
 - **Updates:** once a day at launch, the app looks at this page for a newer version and offers to download it. Turn it off, or check by hand, in **Settings ▸ Updates** or with **Northglow Tracker ▸ Check for Updates…**. Nothing about you or your Mac is sent.
 - **Command line:** the app can render a song without its window: `"Northglow Tracker.app/Contents/MacOS/NorthglowTracker" --render song.xm out.wav`.
