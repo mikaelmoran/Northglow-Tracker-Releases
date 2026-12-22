@@ -2,7 +2,7 @@
 
 ![Northglow Tracker](docs/images/keyart.jpg)
 
-**Northglow Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a sampler, vocal effects, a melody assistant, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
+**Northglow Tracker** is a modern music tracker for the Mac, built in the spirit of the Amiga and PC trackers of the '90s. It's a fast keyboard-driven pattern editor with a contemporary sound engine, a synth, a modular synth, a sampler, vocal effects, a melody assistant, an arrangement view, a live mode, MIDI, a song generator and a visual lab that turns your song into a music video. Your old **MOD, XM, IT and S3M** files open straight away.
 
 It is a native Mac app written in Swift, and not a port or an emulator.
 
@@ -21,13 +21,15 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 ### A tracker that feels at home on a modern Mac
 - **Pattern editor:**
   - Write notes on the computer keyboard (two octaves, by physical key position).
-  - Deep undo and redo (300 steps), with a **History** window that names every step. Click one to jump straight back to it.
+  - Deep undo and redo (300 steps), tempo changes included, with a **History** window that names every step. Click one to jump straight back to it.
   - Block selection with copy, cut, paste and mix-paste.
   - Transpose, volume scaling, fades and **interpolation** of volume or effect values.
 - **The classic effect set:** arpeggio, portamento, vibrato, tremolo, retrigger, note delay, pattern loops and the rest. Every XM volume-column command works too, so songs written in the old tools play back correctly.
 - **Channels:** up to 32. Each channel card has a live oscilloscope, mute and solo.
 - **Per-channel effects:** low-pass or high-pass filter with resonance, drive, bitcrusher and a tempo-synced ping-pong delay.
 - **Mixer:** master volume, reverb and stereo width. Interpolation can be Amiga, Linear or Cubic.
+- **Sidechain ducking:** let pads and bass dip on every kick and swell back, the classic pump. Choose the channel to duck under, the depth and the release, and watch the dip live.
+- **Key and scale:** set the song's key (major, minor, the modes, pentatonics or blues). Notes outside it show in amber, the piano dims them, and a lock keeps new notes in key. **Detect** finds the key of a song and **Fit Notes** moves stray notes into it.
 - **Groove:** swing on 16ths or 8ths, humanized timing and velocity, and groove presets from Light swing to Hard swing. Keep single channels straight, so the bass stays on the grid while the hats swing.
 - **Paula A500 mode:** emulates the Amiga's 8-bit output, its RC and "LED" filters (E00/E01) and hard left/right panning. MOD files open in this mode automatically.
 
@@ -110,6 +112,23 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
 
 ![Visual Lab visualizer](docs/images/visual-lab-visualizer.png)
 
+### Arrangement
+![Arrangement view](docs/images/arrangement.png)
+
+The **Arrange** tab (⌥⌘0) shows the whole song as blocks, each with a picture of its notes. Drag blocks to reorder them, repeat a part, make a copy unique, or add a new pattern after one. A playhead follows the song.
+
+### Key and sidechain
+![Song key](docs/images/song-key.png)
+
+![Sidechain ducking](docs/images/sidechain.png)
+
+The key button next to the groove control sets the song's key. The melody assistant, autotune and the modular synth's **In key** chords follow it. Sidechain ducking sits on each channel's **Dynamics** page.
+
+### Live mode
+![Live mode](docs/images/live-mode.png)
+
+**Pattern ▸ Live Mode…** (⌥⌘L) turns the song into a grid of clips: each channel loops its own pattern. Launch clips or whole rows, and choose whether they start right away, on the next beat, bar, two bars or pattern.
+
 ### Song templates
 ![Song templates](docs/images/song-templates.png)
 
@@ -177,7 +196,10 @@ Every edit gets a name, such as "Pattern 00 · 3 cells", "Groove" or "Chord Mino
 | **XM** (envelopes, multi-sample instruments, 16-bit) | **XM** |
 | **IT** (Impulse Tracker, including compressed samples) | **MOD**: samples are resampled and notes folded into the Amiga's range |
 | **S3M** (Scream Tracker 3) | **WAV**, **M4A** and **MP3** |
-| | **Stems**: one WAV per channel, equal length, ready for your DAW |
+| **MIDI files** (.mid), with drums mapped to the kit | **Stems**: one WAV per channel or per instrument, dry or with reverb, 16 or 24 bit |
+| | **MIDI files**: drums on channel 10 with General MIDI notes |
+
+![Export Stems](docs/images/stems.png)
 
 When a format can't hold everything, Northglow tells you what changed. That happens when an IT file uses features the engine doesn't have, or when you save to MOD.
 
@@ -187,6 +209,8 @@ When a format can't hold everything, Northglow tells you what changed. That happ
 - **Remappable keys:** every key for transport, editing, octave and instrument can be changed in Settings.
 - **Audio settings:** choose the output device and buffer size, with the latency shown.
 - **Autosave:** your song is saved every 30 seconds. After a crash, Northglow offers to restore it.
+- **Never lose an edit:** quitting, closing the window or opening another song asks whether to save your changes first.
+- **Sound Library** (⌥⌘5): add your sample folders, search them by name or folder, preview a sound and load it into an instrument.
 
 ## Screenshots
 
