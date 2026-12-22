@@ -21,13 +21,14 @@ It is a native Mac app written in Swift, and not a port or an emulator.
 ### A tracker that feels at home on a modern Mac
 - **Pattern editor:**
   - Write notes on the computer keyboard (two octaves, by physical key position).
-  - Deep undo and redo (300 steps).
+  - Deep undo and redo (300 steps), with a **History** window that names every step. Click one to jump straight back to it.
   - Block selection with copy, cut, paste and mix-paste.
   - Transpose, volume scaling, fades and **interpolation** of volume or effect values.
 - **The classic effect set:** arpeggio, portamento, vibrato, tremolo, retrigger, note delay, pattern loops and the rest. Every XM volume-column command works too, so songs written in the old tools play back correctly.
 - **Channels:** up to 32. Each channel card has a live oscilloscope, mute and solo.
 - **Per-channel effects:** low-pass or high-pass filter with resonance, drive, bitcrusher and a tempo-synced ping-pong delay.
-- **Mixer:** master volume, reverb, stereo width and **swing** (straight to triplet shuffle). Interpolation can be Amiga, Linear or Cubic.
+- **Mixer:** master volume, reverb and stereo width. Interpolation can be Amiga, Linear or Cubic.
+- **Groove:** swing on 16ths or 8ths, humanized timing and velocity, and groove presets from Light swing to Hard swing. Keep single channels straight, so the bass stays on the grid while the hats swing.
 - **Paula A500 mode:** emulates the Amiga's 8-bit output, its RC and "LED" filters (E00/E01) and hard left/right panning. MOD files open in this mode automatically.
 
 ### Voice and space, on every channel
@@ -109,6 +110,16 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
 
 ![Visual Lab visualizer](docs/images/visual-lab-visualizer.png)
 
+### Song templates
+![Song templates](docs/images/song-templates.png)
+
+Start a new song from **Synthwave, Drum & Bass, Chiptune, Lo-fi Beats, House** or **Ambient**. Each one comes with its own tempo and groove, plus drums, bass, chords and a melody to build on. ⌘Z brings back the song you had.
+
+### History
+![History](docs/images/history.png)
+
+Every edit gets a name, such as "Pattern 00 · 3 cells", "Groove" or "Chord Minor". Click a step to go back to it. Steps you undo stay in the list until you make a new edit.
+
 ### Song generator
 ![Song generator](docs/images/song-generator.png)
 
@@ -136,6 +147,21 @@ Everything lands as ordinary notes, and ⌘Z undoes it.
 - **Multi-sample instruments:** up to 16 samples per instrument. Paint on the keyboard which keys play which sample.
 
 ![Synth](docs/images/synth.png)
+
+### Modular synth
+![Modular synth](docs/images/modular-synth.png)
+
+- **Patch your own instruments:** drag cables between blocks, and the sound plays live in your patterns.
+- **Blocks:**
+  - Sources: oscillators, wavetables, noise, and a **Sampler** that plays any instrument in the song.
+  - Shaping: filters, amp and mixer.
+  - Modulation: envelopes with a gate input, LFOs, a step sequencer that can lock to the song's rows, drift, and sample & hold.
+  - Effects: drive, crusher, delay and chorus.
+- **Voices and chords:** up to 8 voices per channel, so notes ring out under each other. One note can also play a whole chord (major, minor, sus, sevenths…).
+- **Live scopes** in every block, and cables that light up as the sound flows.
+- **MIDI Learn:** right-click a knob, choose MIDI Learn and turn a controller.
+- **Presets and My Patches:** 12 built-in sounds and "Surprise Me". Save your own, and share them as `.ngpatch` files.
+- **To Sample** turns a patch into a normal instrument. Patches are also rendered automatically when you export to XM or MOD.
 
 ### MIDI
 - **Keyboard input:**
